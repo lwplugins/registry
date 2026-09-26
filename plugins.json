@@ -119,5 +119,16 @@
 		"settings_page": "lw-firewall",
 		"github": "https://github.com/lwplugins/lw-firewall",
 		"status": "stable"
+	},
+	"lw-slider": {
+		"name": "LW Slider",
+		"description": "Lightweight responsive slider with a block and a slider manager.",
+		"icon": "dashicons-images-alt2",
+		"icon_color": "#e91e63",
+		"icon_svg": "https://raw.githubusercontent.com/lwplugins/registry/main/icons/lw-slider.svg",
+		"constant": "LW_SLIDER_VERSION",
+		"settings_page": "lw-slider",
+		"github": "https://github.com/lwplugins/lw-slider",
+		"status": "stable"
 	}
 }
