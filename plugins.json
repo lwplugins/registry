@@ -130,5 +130,16 @@
 		"settings_page": "lw-scan",
 		"github": "https://github.com/lwplugins/lw-scan",
 		"status": "stable"
+	},
+	"lw-migration": {
+		"name": "LW Migration",
+		"description": "Backup, restore and migration, compatible with .wpress archives.",
+		"icon": "dashicons-migrate",
+		"icon_color": "#0e7490",
+		"icon_svg": "https://raw.githubusercontent.com/lwplugins/registry/main/icons/lw-migration.svg",
+		"constant": "LW_MIGRATION_VERSION",
+		"settings_page": "lw-migration",
+		"github": "https://github.com/lwplugins/lw-migration",
+		"status": "hidden"
 	}
 }
