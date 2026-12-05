@@ -85,7 +85,7 @@
 		"constant": "LW_TRANSLATE_VERSION",
 		"settings_page": "lw-translate",
 		"github": "https://github.com/lwplugins/lw-translate",
-		"status": "beta"
+		"status": "stable"
 	},
 	"lw-pixel": {
 		"name": "LW Pixel",
@@ -107,7 +107,7 @@
 		"constant": "LW_IMG_VERSION",
 		"settings_page": "lw-img",
 		"github": "https://github.com/lwplugins/lw-img",
-		"status": "beta"
+		"status": "stable"
 	},
 	"lw-firewall": {
 		"name": "LW Firewall",
@@ -140,6 +140,6 @@
 		"constant": "LW_MIGRATION_VERSION",
 		"settings_page": "lw-migration",
 		"github": "https://github.com/lwplugins/lw-migration",
-		"status": "hidden"
+		"status": "stable"
 	}
 }
